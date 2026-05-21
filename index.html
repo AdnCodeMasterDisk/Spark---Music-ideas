@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de Ideas Musicales</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <main class="app">
+      <h1>Spark</h1>
+      <h2>Generador de ideas musicales</h2>
+
+      <div id="ideaBox" class="idea-box">
+        Presiona generar para iniciar una idea musical.
+      </div>
+
+      <button onclick="generateMusicIdea()">Generar idea musical</button>
+
+      <section class="grid">
+        <div class="card">
+          <span class="label">DAW</span>
+          <span id="dawResult" class="value">-</span>
+        </div>
+
+        <div class="card">
+          <span class="label">Género</span>
+          <span id="genreResult" class="value">-</span>
+        </div>
+
+        <div class="card">
+          <span class="label">BPM</span>
+          <span id="bpmResult" class="value">-</span>
+        </div>
+
+        <div class="card">
+          <span class="label">Mood</span>
+          <span id="moodResult" class="value">-</span>
+        </div>
+
+        <div class="card">
+          <span class="label">Objetivo</span>
+          <span id="goalResult" class="value">-</span>
+        </div>
+
+        <div class="card">
+          <span class="label">Elemento central</span>
+          <span id="elementResult" class="value">-</span>
+        </div>
+
+        <div class="card">
+          <span class="label">Plugins sugeridos</span>
+          <div id="pluginsResult" class="plugin-list"></div>
+        </div>
+
+        <div class="card">
+          <span class="label">Escala</span>
+          <span id="scaleResult" class="value">-</span>
+        </div>
+      </section>
+    </main>
+  </body>
+
+  <script src="script.js"></script>
+</html>
